@@ -128,3 +128,5 @@ def main():
     **Note:** Make sure the backend server is running on `http://localhost:8000`
     """)
 
+if __name__ == "__main__":
+    main()
