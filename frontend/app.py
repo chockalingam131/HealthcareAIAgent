@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # Backend API URL
-BACKEND_URL = "http://localhost:8000"
+BACKEND_URL = "https://healthcareaiagent.onrender.com"#http://localhost:8000"
 
 def call_diagnosis_api(query: str) -> dict:
     """
