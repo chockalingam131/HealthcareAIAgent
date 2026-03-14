@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Influenza (Flu)",
+        "description": "A contagious respiratory illness caused by influenza viruses. Symptoms include fever, cough, sore throat, runny nose, muscle aches, fatigue, and sometimes vomiting or diarrhea."
+    },
+    {
+        "name": "Common Cold",
+        "description": "A viral infection of the upper respiratory tract. Symptoms include runny nose, sore throat, cough, congestion, sneezing, and mild fever."
+    },
+    {
+        "name": "COVID-19",
+        "description": "A disease caused by the SARS-CoV-2 virus. Symptoms may include fever, cough, shortness of breath, fatigue, loss of taste or smell, and in severe cases, pneumonia."
+    },
+    {
+        "name": "Pneumonia",
+        "description": "An infection that inflames the air sacs in one or both lungs. Symptoms include cough with phlegm, fever, chills, and difficulty breathing."
+    },
+    {
+        "name": "Bronchitis",
+        "description": "Inflammation of the bronchial tubes. Symptoms include persistent cough, mucus production, fatigue, shortness of breath, and chest discomfort."
+    }
+]
